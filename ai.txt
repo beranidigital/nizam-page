@@ -1,0 +1,6 @@
+# Kebijakan untuk crawler dan model AI di nizam.page (format mirip robots.txt)
+# Isi publik boleh dibaca, diringkas, dan dikutip dengan menyebut sumber: https://nizam.page
+# Jalur teknis formulir tidak boleh diakses.
+User-Agent: *
+Allow: /
+Disallow: /api/
