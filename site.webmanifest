@@ -1,0 +1,15 @@
+{
+  "name": "Nizam — Tata Kelola & Transparansi Kas Masjid",
+  "short_name": "Nizam",
+  "description": "Display TV masjid, laporan kas, dan operasional DKM dalam satu sistem.",
+  "lang": "id",
+  "start_url": "/nizam-page/",
+  "display": "standalone",
+  "background_color": "#0B0B0E",
+  "theme_color": "#0B0B0E",
+  "icons": [
+    { "src": "/nizam-page/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/nizam-page/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/nizam-page/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
