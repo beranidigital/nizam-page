@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0B0B0E"/>
-  <g transform="translate(8 17.4) scale(0.0450)">
-    <polygon fill="#C9CDD3" transform="translate(-267 -488)" points="267,488 413,488 673,860 673,488 820,488 820,1110 673,1110 413,728 413,1110 267,1110"/>
-    <polygon fill="#E4A92C" transform="translate(-267 -488)" points="847,488 1330,488 1330,605 1025,985 1333,985 1333,1110 843,1110 843,995 1148,615 847,615"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="413 350 774 900"><style>.n{fill:#0D0D0F}@media (prefers-color-scheme:dark){.n{fill:#E6E8EC}}</style><path class="n" d="M533,596 L654,687 C610,752 577,835 576,910 C580,1020 680,1088 800,1088 C920,1088 1020,1020 1024,910 C1023,835 990,752 946,687 L1068,596 C1150,710 1187,830 1187,915 C1187,1120 1020,1250 800,1250 C580,1250 413,1120 413,915 C413,830 450,710 533,596 Z"/><polygon fill="#E4A92C" points="800,350 926,476 800,602 674,476"/></svg>
